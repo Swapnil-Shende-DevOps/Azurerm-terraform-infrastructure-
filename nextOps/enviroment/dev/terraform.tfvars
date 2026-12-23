@@ -25,7 +25,7 @@ subnet = {
 
 linux_virtual_machine = {
   vm = {
-    vm_name = "dev_vm"
+    vm_name = "dev-vm"
     vm_size = "Standard_B1s"
     admin_username = "azureuser"
     rg_name = "dev_rg"
